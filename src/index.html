@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>失声乐园  |  HUSH FACTORY</title>
+<style>/* CSS */</style></head>
+<body>
+<canvas id="viewport"></canvas>
+<div id="vignette"></div><div id="danger"></div><div id="blink"></div>
+<main id="hud" hidden>
+  <div id="mission"><div class="mono" id="zone"></div><div id="task"></div><div id="score"></div></div>
+  <div id="escape" class="mono">ESC　暂停</div>
+  <div id="aim"></div><div id="act"></div><div id="locator"></div>
+  <div id="bottom">
+    <div id="kit"><span id="sound"></span><div class="meter"><div id="energy"></div></div></div>
+    <div id="tools"><span id="signal"></span><span id="wind"></span><span id="torch"></span></div>
+  </div>
+  <div id="subtitle"></div><div id="alert"></div>
+</main>
+<div id="menu" class="title">
+  <div id="cover"></div><canvas id="dust"></canvas>
+  <div class="stamp mono"><i></i><b>SITE 07</b>　/　收容记录　Δ-07</div>
+  <section id="home">
+    <canvas id="logo" width="1440" height="410" aria-label="失声乐园"></canvas>
+    <div class="eng mono"><em></em>HUSH FACTORY<em></em></div>
+    <nav>
+      <button id="resume" hidden>继续游戏</button>
+      <button id="new">开始游戏</button>
+      <button data-to="manual">操作说明</button>
+      <button data-to="dossier">收容档案</button>
+      <button data-to="settings">游戏设置</button>
+    </nav>
+  </section>
+  <section id="intermission" hidden>
+    <small class="mono" id="category"></small>
+    <h1 id="heading"></h1><p id="summary"></p>
+    <nav>
+      <button id="continue"></button>
+      <button data-to="manual">操作说明</button>
+      <button data-to="settings">游戏设置</button>
+      <button id="quit">返回标题</button>
+    </nav>
+  </section>
+  <section class="page" id="manual" hidden>
+    <small class="mono">FIELD GUIDE　 /　07</small><h1>操作说明</h1>
+    <div class="row"><b>W A S D</b>移动　·　鼠标转动视角</div>
+    <div class="row"><b>Shift</b>按住奔跑，松开恢复体力</div>
+    <div class="row"><b>左键 / E</b>瞄准亮环，发射磁索或操作开关</div>
+    <div class="row"><b>Q</b>向前投掷发条诱饵，吸引报幕员</div>
+    <div class="row"><b>F</b>开关手电，熄灯可以降低暴露距离</div>
+    <div class="row"><b>空格</b>按住扫描，跟随地面光点寻路</div>
+    <div class="row"><b>Esc / P</b>暂停游戏</div>
+    <p>若鼠标未锁定，可按住右键拖动视角，或用方向键环顾。</p>
+    <button class="back">返回</button>
+  </section>
+  <section class="page" id="dossier" hidden>
+    <small class="mono">SCP-CN-Δ07　 /　EUCLID</small><h1>报幕员</h1>
+    <p>特殊收容措施</p>
+    <p>将乐园玩具厂的三台回声机保持在静音状态。进入后室零层的人员须携带磁索和发条诱饵。听到三声铃响时，禁止回应。</p>
+    <p>1997 年 6 月 1 日，整条装配线停工。厂内广播仍在念孩子们的名字。搜救员推开舞台后的卷帘门，发现一片没有尽头的黄色办公室。</p>
+    <p class="ink">最后一条值班记录　“我把它的发条拆了。可每次听到我的脚步，它就又能走几步。”</p>
+    <button class="back">返回</button>
+  </section>
+  <section class="page" id="settings" hidden>
+    <small class="mono">SYSTEM　 /　07</small><h1>游戏设置</h1>
+    <label>耳机音量<input type="range" id="volume" min="0" max="100" value="60"></label>
+    <label>视角灵敏度<input type="range" id="sens" min="20" max="220" value="100"></label>
+    <label>画面亮度<input type="range" id="bright" min="65" max="175" value="105"></label>
+    <label>镜头晃动<input type="range" id="shake" min="0" max="100" value="65"></label>
+    <label>减少闪烁<input type="checkbox" id="safe"></label>
+    <label>全屏显示<input type="checkbox" id="full"></label>
+    <button class="back">返回</button>
+  </section>
+  <div class="foot mono"><span class="phones"></span>建议佩戴耳机　 ·　含突发惊吓与闪烁画面</div>
+  <div class="tape mono"><span></span> 1997.06.01　 02:17:09</div>
+</div>
+<div id="grain"></div>
+<div id="failure" hidden></div>
+<script>/* GAME */</script></body></html>
+<script type="application/json" id="recordings">/* VOICE */</script>
